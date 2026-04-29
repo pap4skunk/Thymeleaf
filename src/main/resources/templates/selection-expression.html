@@ -1,10 +1,21 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en"
+xmlns:th="http://www.thymeleaf.org"
+>
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <title>Selection Expressions</title>
 </head>
 <body>
-$END$
+
+<h1>Selection Expressions Demo</h1>
+<h2>User Details:</h2>
+<div th:object="${user}">
+    <p>Username: <strong th:text="*{username}"></strong></p>
+    <p>Email: <strong th:text="*{email}"></strong></p>
+    <p>Password: <strong th:text="*{password}"></strong></p>
+
+</div>
+
 </body>
 </html>
